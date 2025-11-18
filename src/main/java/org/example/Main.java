@@ -31,8 +31,8 @@ public class Main {
         }
 
         //actualizar género de peliculas
-        int afectados = dao.updateGeneroForGenero("Drama", "Deporte");
-        System.out.println("Películas actualizadas de Drama a Deporte: " + afectados);
+        int afectados = dao.updateGeneroForGenero("Deporte", "Nuevo Genero");
+        System.out.println("Películas actualizadas de Deporte a Nuevo Genero: " + afectados);
     }
 
 }
