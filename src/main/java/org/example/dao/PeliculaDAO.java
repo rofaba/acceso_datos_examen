@@ -54,26 +54,6 @@ public class PeliculaDAO implements iDAO<Pelicula> {
         }
     }
 
-    @Override
-    public void actualizar(Pelicula entidad) throws Exception {
-
-    }
-
-    @Override
-    public void eliminar(int id) throws SQLException {
-        String sql = "DELETE FROM pelicula WHERE id=?";
-        try (Connection cn = ds.getConnection();
-             PreparedStatement ps = cn.prepareStatement(sql)) {
-            ps.setInt(1, id);
-            ps.executeUpdate();
-        }
-    }
-
-    @Override
-    public Pelicula buscarPorId(int id) throws Exception {
-        return null;
-    }
-
 
     @Override
     public long countAll() throws Exception {
@@ -88,6 +68,7 @@ public class PeliculaDAO implements iDAO<Pelicula> {
             return 0;
         }
     }
+
     @Override
     public int updateGeneroForGenero(String oldGenero, String newGenero) throws Exception {
         String sql = "UPDATE pelicula SET genero = ? WHERE genero = ?";

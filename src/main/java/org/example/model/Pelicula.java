@@ -68,7 +68,7 @@ public class Pelicula {
                 "id=" + id +
                 ", titulo='" + titulo + '\'' +
                 ", genero='" + genero + '\'' +
-                ", anio_lanzamiento=" + anio_lanzamiento +
+                ", año=" + anio_lanzamiento +
                 ", director='" + director +
                 '.';
     }

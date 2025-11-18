@@ -15,7 +15,7 @@ public class Main {
             System.out.println("-----------------------");
 
             // nueva pelicula
-            Pelicula nuevo = new Pelicula("Rocky", "Drama", "1976", "John G. Avildsen");
+            Pelicula nuevo = new Pelicula("Toy Story 4", "Animación", "2019", "Josh Cooley");
             dao.guardar(nuevo);
             System.out.println("Pelicula agregada a la base de datos.");
 
@@ -31,9 +31,8 @@ public class Main {
         }
 
         //actualizar género de peliculas
-        int afectados = dao.updateGeneroForGenero("Deporte", "Drama");
-        System.out.println("Películas actualizadas de Deporte a Drama: " + afectados);
+        int afectados = dao.updateGeneroForGenero("Drama", "Deporte");
+        System.out.println("Películas actualizadas de Drama a Deporte: " + afectados);
     }
-
 
 }
